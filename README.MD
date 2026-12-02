@@ -4,7 +4,7 @@ Este proyecto presenta una guía de introducción al ciclo de vida de los datos 
 
 ## Mapa del tema
 
-![Ciclo de vida de los datos](img/Proposito_introduccion.svg)
+![Ciclo de vida de los datos](Proposito_introduccion.svg)
 
 ## Propósito
 
